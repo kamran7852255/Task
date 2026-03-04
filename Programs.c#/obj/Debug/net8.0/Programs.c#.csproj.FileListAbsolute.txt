@@ -1,0 +1,14 @@
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\bin\Debug\net8.0\Programs.c#.exe
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\bin\Debug\net8.0\Programs.c#.deps.json
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\bin\Debug\net8.0\Programs.c#.runtimeconfig.json
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\bin\Debug\net8.0\Programs.c#.dll
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\bin\Debug\net8.0\Programs.c#.pdb
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\Programs.c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\Programs.c#.AssemblyInfoInputs.cache
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\Programs.c#.AssemblyInfo.cs
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\Programs.c#.csproj.CoreCompileInputs.cache
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\Programs.c#.dll
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\refint\Programs.c#.dll
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\Programs.c#.pdb
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\Programs.c#.genruntimeconfig.cache
+C:\Users\Classtime.PC_6_213_11\source\repos\Programs.c#\Programs.c#\obj\Debug\net8.0\ref\Programs.c#.dll
